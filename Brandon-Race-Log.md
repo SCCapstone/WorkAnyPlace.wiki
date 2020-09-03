@@ -1,1 +1,0 @@
-9/3- I organized our first team meeting, we had our first team meeting
