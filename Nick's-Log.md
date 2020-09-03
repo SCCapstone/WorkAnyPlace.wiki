@@ -1,0 +1,1 @@
+9/6 Log: I attended our first meeting on Thursday the third. I spoke with teammates about our ideas and deliverables of the first weeks assignment. Other than that not much, next meeting is scheduled for Monday the 7th.
