@@ -1,6 +1,6 @@
 As Charles, I want a page where I can post jobs that I have around the house so that I have time to be with my family.
 
-As Joseph, I want a page that I can message the people that work for me so I can let them know about if anything changes.
+As Joseph, I want a page that I can message the people that work for me so I can let them know if anything changes.
 
 As Alice, I want a pay section of the app that allows me to transfer money to the people that work for me or confirm that I paid them so that I have conformation I paid them.
 
