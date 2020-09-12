@@ -1,2 +1,5 @@
 9/3/2020
 * Created a personal log. Added a "Team Organization" wiki page. 
+
+9/12/2020
+* I created some of the user stories and began to learn Angular for our app production.
