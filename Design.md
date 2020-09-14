@@ -1,10 +1,19 @@
 Pages:
--Login
+Anthony
+-Login 
 -Signup
+
+Nick
 -Jobs
--Create job page
 -My jobs page
+
+Janki
+-Create job page
+
+Brandon
 -Message Page(page that displays all convos)
 -Conversation Page(page that displays a convo)
+
+Caleb
 -Wallet Page
 
