@@ -14,5 +14,7 @@ This page simply allows the user to create an account on WorkAnyPlace using thei
 
 This page is used to sign in to an existing WorkAnyPlace account using an email and password. If a password is forgotten, the user can click on the forgot password link and a password reset email will be generated. There is also a link to the sign up page to be used if the user has not created an account before.
 
+*The two unique design perspectives for login and sign up were used to demonstrate what WorkAnyPlace will look like across multiple platforms.
+
 ***
 
