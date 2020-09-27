@@ -36,3 +36,9 @@ This is the Account settings page. Here the user can change edit their profile p
 ![](https://i.imgur.com/SzU92F3.png)
 
 On this page a user can rate someone who has completed a job for them. This will be used to determine their average start rating. The rating will work by giving the worker a rating out of 5 stars and they can also leave comments. This page will be available to the user after the worker has completed the job.
+
+***
+## View Profile
+![](https://i.imgur.com/C8svGXc.png)
+
+This is the View Profile page. To get to this page the user has to click on the profile picture icon of another user. On this page it displays the username, star rating, reviews left from the comment section of the rate page from other users, and the user's group. This will allow users to know some information about other users.
