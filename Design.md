@@ -18,7 +18,7 @@ This page is used to sign in to an existing WorkAnyPlace account using an email 
 
 ***
 
-![](https://user-images.githubusercontent.com/69923753/94377981-9b732680-00f3-11eb-92a2-32531f77097e.png)
+![](https://user-images.githubusercontent.com/69923753/94378039-19373200-00f4-11eb-9ffc-94e49939112d.png)
 
 
 ## Stat
