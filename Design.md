@@ -20,6 +20,6 @@ This page is used to sign in to an existing WorkAnyPlace account using an email 
 
 
 ## Stats
-![](https://imgur.com/a/lpmuJls)
+![Stats Page](https://imgur.com/a/lpmuJls)
 
 ***
