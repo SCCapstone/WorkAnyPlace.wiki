@@ -29,3 +29,10 @@ The stats page is the 4th tab connected to the main tabs. This page was original
 ![](https://i.imgur.com/QWuimlS.png)
 
 This is the Account settings page. Here the user can change edit their profile picture, name, username, email and group. It can be reached from the settings icon on the stats page.
+
+***
+
+## Rate User
+![](https://i.imgur.com/SzU92F3.png)
+
+On this page a user can rate someone who has completed a job for them. This will be used to determine their average start rating. The rating will work by giving the worker a rating out of 5 stars and they can also leave comments. This page will be available to the user after the worker has completed the job.
