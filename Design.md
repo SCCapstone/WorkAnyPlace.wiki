@@ -18,8 +18,3 @@ This page is used to sign in to an existing WorkAnyPlace account using an email 
 
 ***
 
-
-## Stats
-![Stats Page](https://i.imgur.com/a/lpmuJls)
-
-***
