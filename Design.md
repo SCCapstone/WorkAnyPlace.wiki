@@ -18,9 +18,20 @@ This page is used to sign in to an existing WorkAnyPlace account using an email 
 
 ***
 
+## Messages
 ![](https://user-images.githubusercontent.com/69923753/94378039-19373200-00f4-11eb-9ffc-94e49939112d.png)
 
+The Messages page is one of the main tabs within the app.  On it, the user can see all of the different conversations they have with different users listed out.  Users also have the ability to start a new conversation from the messages page.
+
+***
+
+## Conversation
 ![](https://user-images.githubusercontent.com/69923753/94378042-1d634f80-00f4-11eb-9991-cdfbcb01532c.png)
+
+The Conversation page is what the user would see after clicking on of the the conversations from the messages page.  This page shows the full conversation between the two users along with the ability to type more in the conversation.
+
+
+***
 
 ## Stat
 ![](https://i.imgur.com/XKWqdtx.png)
