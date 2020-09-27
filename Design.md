@@ -18,4 +18,4 @@ This page is used to sign in to an existing WorkAnyPlace account using an email 
 
 ***
 
-![](https://imgur.com/a/lpmuJls)
+![](https://i.imgur.com/Q9ijluX.png)
