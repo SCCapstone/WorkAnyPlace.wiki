@@ -19,7 +19,7 @@ This page is used to sign in to an existing WorkAnyPlace account using an email 
 ***
 
 ## Stat
-![](https://i.imgur.com/Q9ijluX.png)
+![](https://i.imgur.com/XKWqdtx.png)
 
 The stats page is the 4th tab connected to the main tabs. This page was originally the wallet page but has been changed to the stats page which will display stats of the user. There will be stats such as how many jobs and hours worked and how much money has been made. This will give the user a good understanding of how much work they have completed and how much they got paid for that work. It will also display the created jobs which refers to the jobs created by the user that someone else has completed. The group stat will be selected by the user from a select list of groups. This will be used as a notification system for when a job with that group has been posted in the users area. This will not hide any other jobs that have a different group from the jobs page. This can also be used to give job posters an idea of what their employee is skilled at. The star rating is used to give other job posters a reference of how the user did on past jobs.
 
