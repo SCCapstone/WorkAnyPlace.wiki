@@ -26,7 +26,7 @@ The stats page is the 4th tab connected to the main tabs. This page was original
 ***
 
 ## Account Settings
-![](https://i.imgur.com/QWuimlS.png)
+![](https://i.imgur.com/I7Dt8Qb.png)
 
 This is the Account settings page. Here the user can change edit their profile picture, name, username, email and group. It can be reached from the settings icon on the stats page.
 
