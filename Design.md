@@ -39,6 +39,6 @@ On this page a user can rate someone who has completed a job for them. This will
 
 ***
 ## View Profile
-![](https://i.imgur.com/C8svGXc.png)
+![](https://i.imgur.com/jEVgcz4.png)
 
 This is the View Profile page. To get to this page the user has to click on the profile picture icon of another user. On this page it displays the username, star rating, reviews left from the comment section of the rate page from other users, and the user's group. This will allow users to know some information about other users.
