@@ -3,3 +3,5 @@
 9/13 - Created a blank app and formed it to have the basic layout of our app in Ionic using angular. Uploaded src folder of app to GitHub. Added 6 user stories to the User Stories wiki.
 
 9/20 - Created design layout for wallet page. Working on improving the design and other pages that link to the wallet page.
+
+9/27 - Created the stats, account settings, rate user and view profile pages on Mockflow. I then uploaded these pages with descriptions to the github design wiki page.
