@@ -2,4 +2,6 @@
 
 9/11 Log: I created the Persona of "Miss Mary Goldstein" and am beginning to learn Angular for our app production.
 
-9?14 Log: Met with team and discussed design colorations, and combinations for the layout of our app. watched design lecture video.
+9/14 Log: Met with team and discussed design colorations, and combinations for the layout of our app. watched design lecture video.
+
+9/27 Log: Completed the Jobs and MyJobs page on Mockflow.com for the Design of these two pages of our app.
