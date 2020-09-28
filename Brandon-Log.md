@@ -8,4 +8,4 @@ Organized and attended our weekly team meeting, created Persona of Michael Pinto
 Organized and attended our weekly team meeting, watched Design Principles video, sketched up basic design idea for Messages and Conversation pages
 
 ## Week of 9/21
-Organized and attended our weekly team meeting, created Messages and Conversation pages in Mockflow
+Organized and attended our weekly team meeting, created Messages and Conversation pages in Mockflow, uploaded these into Design wiki
