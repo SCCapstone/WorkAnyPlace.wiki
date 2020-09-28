@@ -59,5 +59,4 @@ On this page a user can rate someone who has completed a job for them. This will
 This is the View Profile page. To get to this page the user has to click on the profile picture icon of another user. On this page it displays the username, star rating, reviews left from the comment section of the rate page from other users, and the user's group. This will allow users to know some information about other users.
 
 
-/Users/jankipatel/Desktop/createAjob.png
 This is the create jobs page. To get to this page the user has to click on the plus sign on the jobs page. On this page, the user can type in the title, description, job type, start date, pay rate and location. The publish post button let the user post the job created. The back button on the top left of the screen lets the user go back to jobs page. 
