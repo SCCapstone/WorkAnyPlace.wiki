@@ -6,3 +6,6 @@
 
 9/14/2020
 * Discussed design ideas with team. Watched design principles video. 
+
+9/27/2020
+*  Created the create a job page on Mockflow. I then uploaded these pages with descriptions to the github design wiki page.
