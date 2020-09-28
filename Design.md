@@ -62,3 +62,8 @@ This is the View Profile page. To get to this page the user has to click on the 
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C38df29c36fc24b6a98d26bd5943ef81f/projects/Mf4df5a7b1666c2490afc92aa3d372f2d1600717272833/pages/2856e7f174db47cd836543a26e65df32/image/2856e7f174db47cd836543a26e65df32.png)
 
 This is the create jobs page. To get to this page the user has to click on the plus sign on the jobs page. On this page, the user can type in the title, description, job type, start date, pay rate and location. The publish post button let the user post the job created. The back button on the top left of the screen lets the user go back to jobs page. 
+## Jobs and MyJobs
+
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Cb9034be23c277340d04b0ae630371d6b/projects/M44002ef0d90a699921c550e65f0d90001600718844363/pages/19ab51aac63f478a8682eb2cb2df1bff/image/19ab51aac63f478a8682eb2cb2df1bff.png)
+ These are the Jobs and MyJobs page. The first, allows workers to search for jobs to work. Based off price, job type, and date, the search bar allows the workers to search for jobs to work here. The scroll bar and navigation panel allow you to click through different pages.
+The MyJobs Page allows you to post and manage the jobs that you posted. Here you can view and edit how many workers have viewed or accepted your jobs. Once the jobs have been accepted they turn purple so that you know that your job will be completed. Once accepted you will then have the ability to communicate with the user and exchange contact information and other details.
