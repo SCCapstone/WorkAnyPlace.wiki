@@ -60,5 +60,4 @@ This is the View Profile page. To get to this page the user has to click on the 
 
 ***
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C38df29c36fc24b6a98d26bd5943ef81f/projects/Mf4df5a7b1666c2490afc92aa3d372f2d1600717272833/pages/2856e7f174db47cd836543a26e65df32/image/2856e7f174db47cd836543a26e65df32.png)
-
 This is the create jobs page. To get to this page the user has to click on the plus sign on the jobs page. On this page, the user can type in the title, description, job type, start date, pay rate and location. The publish post button let the user post the job created. The back button on the top left of the screen lets the user go back to jobs page. 
