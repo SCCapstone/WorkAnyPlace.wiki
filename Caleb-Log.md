@@ -5,3 +5,5 @@
 9/20 - Created design layout for wallet page. Working on improving the design and other pages that link to the wallet page.
 
 9/27 - Created the stats, account settings, rate user and view profile pages on Mockflow. I then uploaded these pages with descriptions to the github design wiki page.
+
+10/4 - Created personal repo and started working on practice ionic app.
