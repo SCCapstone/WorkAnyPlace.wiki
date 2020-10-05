@@ -9,3 +9,6 @@ Organized and attended our weekly team meeting, watched Design Principles video,
 
 ## Week of 9/21
 Organized and attended our weekly team meeting, created Messages and Conversation pages in Mockflow, uploaded these into Design wiki
+
+## Week of 9/28
+Organized and attended our weekly team meeting, watched Requirements video
