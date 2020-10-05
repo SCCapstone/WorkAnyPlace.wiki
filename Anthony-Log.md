@@ -9,3 +9,6 @@ Discussed design ideas with team, watched Design Principles lecture.
 
 ## Sep 28, 2020
 Created WorkAnyPlace logo, created Sign Up and Login pages in Mockflow, uploaded these into Design wiki.
+
+## October 5, 2020
+Discussed requirements with team.
