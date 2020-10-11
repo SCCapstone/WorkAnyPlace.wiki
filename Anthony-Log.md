@@ -12,3 +12,6 @@ Created WorkAnyPlace logo, created Sign Up and Login pages in Mockflow, uploaded
 
 ## October 5, 2020
 Discussed requirements with team.
+
+## October 11, 2020
+Finalized research milestone: https://github.com/SCCapstone/m3-anthonycastellano
