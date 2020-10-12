@@ -1,5 +1,5 @@
 1. Sign up for an account-User can create account with valid email, username and password.
-2. Use can log in to existing account- Allow user to securely sign in with username and password to WorkAnyPlace app.
+2. User can log in to existing account- Allow user to securely sign in with username and password to WorkAnyPlace app.
 3. Search a job- use search bar to find jobs that you'd like to accomplish.
 4. Post a job - allows user to post jobs that other users can accept
 5. Accept a job - user can accept job and they will be added to their my jobs
