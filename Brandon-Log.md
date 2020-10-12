@@ -14,4 +14,4 @@ Organized and attended our weekly team meeting, created Messages and Conversatio
 Organized and attended our weekly team meeting, watched Requirements video
 
 ## Week of 10/4
-Organized and attended our weekly team meeting, worked with team to come up with different app features, completed Research milestone sample app https://github.com/SCCapstone/m3-brandonrace
+Organized and attended our weekly team meeting, worked with team to come up with different app features for Requirements milestone, completed Research milestone sample app https://github.com/SCCapstone/m3-brandonrace
