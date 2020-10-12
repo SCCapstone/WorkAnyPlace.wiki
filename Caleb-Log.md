@@ -7,3 +7,5 @@
 9/27 - Created the stats, account settings, rate user and view profile pages on Mockflow. I then uploaded these pages with descriptions to the github design wiki page.
 
 10/4 - Created personal repo and started working on practice ionic app.
+
+10/11 - Worked on research app. Added it to GitHub and then created a screen recording and uploaded it to youtube. The link is in the README in my personal repo. Link to personal repo: https://github.com/SCCapstone/m3-culch . Also, I added some detail to the requirements page.
