@@ -5,3 +5,5 @@
 9/14 Log: Met with team and discussed design colorations, and combinations for the layout of our app. watched design lecture video.
 
 9/27 Log: Completed the Jobs and MyJobs page on Mockflow.com for the Design of these two pages of our app.
+
+10/11 Log: Completed the first draft of "Available Jobs" page on ionic server, continuing to work on that. Worked on requirements page summaries.
