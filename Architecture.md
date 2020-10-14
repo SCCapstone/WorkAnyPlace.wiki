@@ -48,6 +48,9 @@ This is not necessarily what our search bar will look like but there will be mul
 
 A list of all the posted jobs, the same view would be on the Jobs page and My Jobs page
 
+## Scroll Bar
+![](https://i.imgur.com/rmtQCO5.png)
+
 # 5. Database Schema
 
 # 6. Queries
