@@ -13,6 +13,9 @@ At the bottom of every page that will allow the user to jump to one of four main
 ## Messages Overview
 ![](https://i.imgur.com/m357GZd.png)
 
+## Messages Header
+![](https://i.imgur.com/FR1mpQX.png)
+
 A list of all the conversations.
 # 5.
 
