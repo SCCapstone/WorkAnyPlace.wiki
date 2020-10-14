@@ -56,7 +56,7 @@ The scroll bar is on the right side of any page that has a list too big to fill 
 # 5. Database Schema
 ## Users
 -name: string  
--dob: number
+-dob: number  
 -username: string  
 -password: string  
 -email: string
