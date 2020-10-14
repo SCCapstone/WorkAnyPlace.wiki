@@ -54,5 +54,15 @@ A list of all the posted jobs, the same view would be on the Jobs page and My Jo
 The scroll bar is on the right side of any page that has a list too big to fill in the screen.  
 
 # 5. Database Schema
+Users
+-name: string
+-username: string
+-password: string
+-jobsCompleted: number
+-hoursWorked: number
+-createdJobs: number
+-moneyMade: number
+-group: number
+-starRating: number
 
 # 6. Queries
