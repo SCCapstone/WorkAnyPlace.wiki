@@ -44,6 +44,7 @@ This is not necessarily what our search bar will look like but there will be mul
 ![](https://i.imgur.com/FWMwss7.png)
 
 
+
 # 5. Database Schema
 
 # 6. Queries
