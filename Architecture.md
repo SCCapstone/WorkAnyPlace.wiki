@@ -59,6 +59,7 @@ The scroll bar is on the right side of any page that has a list too big to fill 
 -dob: number
 -username: string  
 -password: string  
+-email: string
 -jobsCompleted: number  
 -hoursWorked: number  
 -createdJobs: number  
@@ -66,12 +67,25 @@ The scroll bar is on the right side of any page that has a list too big to fill 
 -group: number  
 -starRating: number  
 
-## Job Posts
--title: string
--pay: number
--group: string
--description: string
--accepted: boolean
 
+
+## Posted Jobs
+-title: string   
+-pay: number  
+-group: string  
+-description: string  
+-address: string
+-postOwner: string
+
+The posted jobs table will hold information related to a job that has been posted. Once a user accepts a posted job, the data from the posted job will be added to the Accepted Jobs table and then deleted from the posted jobs. This table will be used to populate the Job Posts page. 
+
+## Accepted Jobs
+-postOwner: string  
+-worker: string  
+-title: string    
+-pay: number  
+-group: string  
+-description: string    
+-address: string  
 
 # 6. Queries
