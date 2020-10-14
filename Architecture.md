@@ -39,6 +39,9 @@ The place where users type information/messages.  Used both on the the Conversat
 ![](https://i.imgur.com/02ljrzr.png)
 
 This is not necessarily what our search bar will look like but there will be multiple search bars across the app to search through posted jobs, accepted jobs, or conversations.
+
+## Job Content List
+![](https://i.imgur.com/FWMwss7.png)
 # 5. Database Schema
 
 # 6. Queries
