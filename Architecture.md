@@ -28,6 +28,8 @@ The messages between a job poster and a job worker.  Each message has a timestam
 ## Conversation Header
 ![](https://i.imgur.com/CiiU9XY.png)
 
+The header at the top of a conversation, says the name of who the conversation is with and has a back button that takes the user back to the Messages page.
+
 ## Send Message Box
 ![](https://i.imgur.com/ZIWDr7q.png)
 
