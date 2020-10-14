@@ -56,6 +56,7 @@ The scroll bar is on the right side of any page that has a list too big to fill 
 # 5. Database Schema
 ## Users
 -name: string  
+-dob: number
 -username: string  
 -password: string  
 -jobsCompleted: number  
@@ -64,5 +65,13 @@ The scroll bar is on the right side of any page that has a list too big to fill 
 -moneyMade: number  
 -group: number  
 -starRating: number  
+
+## Job Posts
+-title: string
+-pay: number
+-group: string
+-description: string
+-accepted: boolean
+
 
 # 6. Queries
