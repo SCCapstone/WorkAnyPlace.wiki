@@ -43,6 +43,9 @@ This is not necessarily what our search bar will look like but there will be mul
 ## Job Content List
 ![](https://i.imgur.com/FWMwss7.png)
 
+## Job Posting Content List
+![](https://i.imgur.com/nCtgfM3.png)
+
 A list of all the posted jobs, the same view would be on the Jobs page and MyJobs page
 
 # 5. Database Schema
