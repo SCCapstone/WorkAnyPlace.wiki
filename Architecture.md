@@ -30,8 +30,10 @@ The messages between a job poster and a job worker.  Each message has a timestam
 
 The header at the top of a conversation, says the name of who the conversation is with and has a back button that takes the user back to the Messages page.
 
-## Send Message Box
+## Message Box
 ![](https://i.imgur.com/ZIWDr7q.png)
+
+The place where users type information/messages.  Used both on the the Conversation page and all of the app when inputting information.
 
 # 5.
 
