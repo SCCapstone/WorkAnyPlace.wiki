@@ -20,6 +20,9 @@ A list of all the conversations.
 
 The header at the top of the Messages page, has a button to start new conversations.
 
+## Conversation Content
+![](https://i.imgur.com/qwx4Lww.png)
+
 
 # 5.
 
