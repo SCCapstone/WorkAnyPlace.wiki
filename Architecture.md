@@ -26,6 +26,9 @@ The header at the top of the Messages page, has a button to start new conversati
 ## Conversation Header
 ![](https://i.imgur.com/CiiU9XY.png)
 
+## Send Message Box
+![](https://i.imgur.com/ZIWDr7q.png)
+
 # 5.
 
 # 6.
