@@ -23,6 +23,8 @@ The header at the top of the Messages page, has a button to start new conversati
 ## Conversation Content
 ![](https://i.imgur.com/qwx4Lww.png)
 
+The messages between a job poster and a job worker.  Each message has a timestamp and is next to the profile picture of the user who said it.
+
 ## Conversation Header
 ![](https://i.imgur.com/CiiU9XY.png)
 
