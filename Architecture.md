@@ -1,4 +1,4 @@
-# 1. SPA or Tradtional?
+# 1. SPA or Traditional?
 
 # 2. URLs
 
