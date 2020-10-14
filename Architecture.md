@@ -23,6 +23,8 @@ The header at the top of the Messages page, has a button to start new conversati
 ## Conversation Content
 ![](https://i.imgur.com/qwx4Lww.png)
 
+## Conversation Header
+![](https://i.imgur.com/CiiU9XY.png)
 
 # 5.
 
