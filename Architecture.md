@@ -35,8 +35,10 @@ The header at the top of a conversation, says the name of who the conversation i
 
 The place where users type information/messages.  Used both on the the Conversation page and all of the app when inputting information.
 
-## Job Search Bar
+## Search Bar
 ![](https://i.imgur.com/02ljrzr.png)
+
+This is not necessarily what our search bar will look like but there will be multiple search bars across the app to search through posted jobs, accepted jobs, or conversations.
 # 5. Database Schema
 
 # 6. Queries
