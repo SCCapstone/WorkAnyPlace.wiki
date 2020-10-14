@@ -67,8 +67,6 @@ The scroll bar is on the right side of any page that has a list too big to fill 
 -group: number  
 -starRating: number  
 
-
-
 ## Posted Jobs
 -title: string   
 -pay: number  
@@ -80,7 +78,7 @@ The scroll bar is on the right side of any page that has a list too big to fill 
 The posted jobs table will hold information related to a job that has been posted. Once a user accepts a posted job, the data from the posted job will be added to the Accepted Jobs table and then deleted from the posted jobs. This table will be used to populate the Job Posts page. 
 
 Description of the table attributes:  
-title - the title is chosen by the post owner  
+title - title of job chosen by post owner.
 pay - pay is also chosen by the post owner. This is the amount a user can make from a job if they decide to complete it for the post owner.  
 group - a group is something all users have that helps them find jobs they will be interested in. The post owner will chose a group which will make the post show up first on the Job Posts page of users that have that group.  
 description - basic description of what the job involves.  
