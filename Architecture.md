@@ -1,8 +1,8 @@
-# 1.
+# 1. SPA or Tradtional?
 
-# 2.
+# 2. URLs
 
-# 3.
+# 3. REST API
 
 # 4. Views
 ## Toolbar
@@ -35,6 +35,6 @@ The header at the top of a conversation, says the name of who the conversation i
 
 The place where users type information/messages.  Used both on the the Conversation page and all of the app when inputting information.
 
-# 5.
+# 5. Database Schema
 
-# 6.
+# 6. Queries
