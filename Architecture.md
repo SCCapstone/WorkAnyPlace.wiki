@@ -11,7 +11,7 @@
 At the bottom of every page that will allow the user to jump to one of four main pages.
 
 ## Messages Overview
-![](https://i.imgur.com/DMrfqY3.png)
+![](https://i.imgur.com/m357GZd.png)
 
 A list of all the conversations.
 # 5.
