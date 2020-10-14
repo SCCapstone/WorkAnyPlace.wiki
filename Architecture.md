@@ -46,10 +46,12 @@ This is not necessarily what our search bar will look like but there will be mul
 ## Job Posting Content List
 ![](https://i.imgur.com/nCtgfM3.png)
 
-A list of all the posted jobs, the same view would be on the Jobs page and My Jobs page
+A list of all the posted jobs, the same view would be on the Jobs page and My Jobs page.
 
 ## Scroll Bar
 ![](https://i.imgur.com/rmtQCO5.png)
+
+The scroll bar is on the right side of any page that has a list too big to fill in the screen.  
 
 # 5. Database Schema
 
