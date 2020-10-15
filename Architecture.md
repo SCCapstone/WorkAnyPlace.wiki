@@ -96,23 +96,23 @@ postOwner - username of person who posts the job.
 
 
 ## Conversation
--title: string
--jobSeeker: string
--jobPoster: string
--date: number
--day: string
--time: number
--search: string
--body: string
+* title: string
+* jobSeeker: string
+* jobPoster: string
+* date: number
+* day: string
+* time: number
+* search: string
+* body: string
 
 
 ## Messages
--title: sting 
--name: string
--date: number
--day: string
--time: number
--preview: string
+* title: sting 
+* name: string
+* date: number
+* day: string
+* time: number
+* preview: string
 
 
 # 6. Queries
