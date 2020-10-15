@@ -115,5 +115,4 @@ postOwner - username of person who posts the job.
 -preview: string
 
 
-
 # 6. Queries
