@@ -78,12 +78,12 @@ The scroll bar is on the right side of any page that has a list too big to fill 
 The posted jobs table will hold information related to a job that has been posted. Once a user accepts a posted job, the data from the posted job will be added to the Accepted Jobs table and then deleted from the posted jobs. This table will be used to populate the Job Posts page. 
 
 Description of attributes:  
-title - title of job chosen by post owner.
-pay - pay is also chosen by the post owner. This is the amount a user can make from a job if they decide to complete it for the post owner.  
-group - a group is something all users have that helps them find jobs they will be interested in. The post owner will chose a group which will make the post show up first on the Job Posts page of users that have that group.  
-description - basic description of what the job involves.  
-address: - address of job. Used to populate Job posts page by showing jobs that are close to the users current location.  
-postOwner - username of person who posts the job.  
+* title - title of job chosen by post owner.
+* pay - pay is also chosen by the post owner. This is the amount a user can make from a job if they decide to complete it for the post owner.  
+* group - a group is something all users have that helps them find jobs they will be interested in. The post owner will chose a group which will make the post show up first on the Job Posts page of users that have that group.  
+* description - basic description of what the job involves.  
+* address - address of job. Used to populate Job posts page by showing jobs that are close to the users current location.  
+* postOwner - username of person who posts the job.  
 
 ## Accepted Jobs
 -postOwner: string  
@@ -106,12 +106,12 @@ postOwner - username of person who posts the job.
 The conversation table will hold the conversation between the jobSeeker and the jobPoster. Once the conversation has been started between two people it will be added to the messages table. 
 
 Description of attributes: 
-jobSeeker - the person interested in the job posted
-jobPoster - the person who posted the job
-date - the date that the message was read
-day - the day that the message was read
-time - the time that the message was read
-body - the part where the sender can write the message 
+* jobSeeker - the person interested in the job posted
+* jobPoster - the person who posted the job
+* date - the date that the message was read
+* day - the day that the message was read
+* time - the time that the message was read
+* body - the part where the sender can write the message 
 
 ## Messages 
 * name: string
@@ -124,12 +124,12 @@ body - the part where the sender can write the message
 The Message table will hold all the messages that the user have with other people on the app. The older messages will have a date of the last message sent/received. The recent messages will have the day and the time of the last message sent/received. It will also preview part of the last message from the conversation table. 
 
 Description of attributes: 
-name - the name of the person who the message is being sent to
-date - the date of the last time the message was received/sent
-day - the day of the last time the message was received/sent
-time - the time of the last time the message was received/sent
-search - the search bar at the top allows one to search a person's name 
-preview - the purview of the conversation 
+* name - the name of the person who the message is being sent to
+* date - the date of the last time the message was received/sent
+* day - the day of the last time the message was received/sent
+* time - the time of the last time the message was received/sent
+* search - the search bar at the top allows one to search a person's name 
+* preview - the purview of the conversation 
 
 
 # 6. Queries
