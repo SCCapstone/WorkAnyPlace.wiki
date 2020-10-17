@@ -96,23 +96,40 @@ postOwner - username of person who posts the job.
 
 
 ## Conversation
-* title: string
 * jobSeeker: string
 * jobPoster: string
 * date: number
 * day: string
 * time: number
-* search: string
 * body: string
 
+The conversation table will hold the conversation between the jobSeeker and the jobPoster. Once the conversation has been started between two people it will be added to the messages table. 
 
-## Messages
-* title: sting 
+Description of attributes: 
+jobSeeker - the person interested in the job posted
+jobPoster - the person who posted the job
+date - the date that the message was read
+day - the day that the message was read
+time - the time that the message was read
+body - the part where the sender can write the message 
+
+## Messages 
 * name: string
 * date: number
 * day: string
 * time: number
+* search: string
 * preview: string
+
+The Message table will hold all the messages that the user have with other people on the app. The older messages will have a date of the last message sent/received. The recent messages will have the day and the time of the last message sent/received. It will also preview part of the last message from the conversation table. 
+
+Description of attributes: 
+name - the name of the person who the message is being sent to
+date - the date of the last time the message was received/sent
+day - the day of the last time the message was received/sent
+time - the time of the last time the message was received/sent
+search - the search bar at the top allows one to search a person's name 
+preview - the purview of the conversation 
 
 
 # 6. Queries
