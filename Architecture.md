@@ -111,13 +111,13 @@ Description of attributes:
 This table will hold information about ongoing accepted jobs. Once a job is accepted by a user, it will be stored in this table. This table will give data to the my jobs page. After a job is completed, it will be deleted from this table.  
 
 Description of attributes:
-postOwner - user who posted the job
-worker - user who accepted the job
-title - job title created by postOwner
-pay - amount of money postOwner will pay to worker
-group - chosen by postOwner to help find people who are skilled at the job they are posting
-description - information provided by the postOwner about the job
-address - address of the job location
+* postOwner - user who posted the job  
+* worker - user who accepted the job  
+* title - job title created by postOwner  
+* pay - amount of money postOwner will pay to worker  
+* group - chosen by postOwner to help find people who are skilled at the job they are posting  
+* description - information provided by the postOwner about the job  
+* address - address of the job location  
 
 ## Conversation
 * jobSeeker: string
