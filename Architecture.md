@@ -67,6 +67,20 @@ The scroll bar is on the right side of any page that has a list too big to fill 
 -group: number  
 -starRating: number  
 
+The Users table will hold any information about the user such as their username, password, star rating, etc.  
+
+Description of attributes:  
+* name - name of the user  
+* dob - date of birth of the user  
+* username - created name by user  
+* password - password created by the user to sign into their account  
+* jobsCompleted - This will be the number of jobs they have completed  
+* hoursWorked - number of hours the user has worked  
+* createdJobs - number of jobs the user has created that other users have completed  
+* moneyMade - amount of money user has made  
+* group - group selected by user to help find jobs they will like  
+* starRating - holds average star rating based on reviews from other users  
+
 ## Posted Jobs
 -title: string   
 -pay: number  
@@ -78,11 +92,11 @@ The scroll bar is on the right side of any page that has a list too big to fill 
 The posted jobs table will hold information related to a job that has been posted. Once a user accepts a posted job, the data from the posted job will be added to the Accepted Jobs table and then deleted from the posted jobs. This table will be used to populate the Job Posts page. 
 
 Description of attributes:  
-* title - title of job chosen by post owner.
-* pay - pay is also chosen by the post owner. This is the amount a user can make from a job if they decide to complete it for the post owner.  
+* title - title of job chosen by post owner.  
+* pay - pay is also chosen by the post owner. This is the amount a user can make from a job if they decide to complete it for the post owner.    
 * group - a group is something all users have that helps them find jobs they will be interested in. The post owner will chose a group which will make the post show up first on the Job Posts page of users that have that group.  
 * description - basic description of what the job involves.  
-* address - address of job. Used to populate Job posts page by showing jobs that are close to the users current location.  
+* address - address of job. Used to populate Job posts page by showing jobs that are close to the users current location.    
 * postOwner - username of person who posts the job.  
 
 ## Accepted Jobs
@@ -94,6 +108,16 @@ Description of attributes:
 -description: string    
 -address: string  
 
+This table will hold information about ongoing accepted jobs. Once a job is accepted by a user, it will be stored in this table. This table will give data to the my jobs page. After a job is completed, it will be deleted from this table.  
+
+Description of attributes:
+postOwner - user who posted the job
+worker - user who accepted the job
+title - job title created by postOwner
+pay - amount of money postOwner will pay to worker
+group - chosen by postOwner to help find people who are skilled at the job they are posting
+description - information provided by the postOwner about the job
+address - address of the job location
 
 ## Conversation
 * jobSeeker: string
