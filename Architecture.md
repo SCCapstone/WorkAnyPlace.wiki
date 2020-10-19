@@ -3,23 +3,23 @@
 # 2. URLs
 Sign Up [www.workanyplace.com/signup](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#sign-up) 
 
-Login https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#login
+Login [www.workanyplace.com/login](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#login)
 
-Messages https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#messages
+Messages [www.workanyplace.com/messages](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#messages)
 
-Conversation Page https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#conversation
+Conversation Page [www.workanyplace/convo](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#conversation)
 
-Stat https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#stat
+Stat [www.workanyplace.com/stat](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#stat)
 
-Account Settings https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#account-settings
+Account Settings [www.workanyplace.com/accountsettings](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#account-settings)
 
-Rate User https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#rate-user
+Rate User [www.workanyplace.com/rateuser](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#rate-user)
 
-View Profile https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#view-profile
+View Profile [www.workanyplace.com/profile](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#view-profile)
 
-Create Jobs https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#create-jobs
+Create Jobs [www.workanyplace.com/createjobs](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#create-jobs)
 
-MyJobs https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#jobs-and-myjobs
+MyJobs [www.workanyplace.com/myjobs](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#jobs-and-myjobs)
 # 3. REST API
 
 # 4. Views
