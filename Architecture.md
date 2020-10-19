@@ -186,3 +186,4 @@ Description of attributes:
 
 
 # 6. Queries
+The Database Queries we expect to need are User, Posted Jobs, Accepted Jobs, Conversation, and Messages. These will be used mostly with SQL inner joins within the User and every other Queries. The Posted and Accepted Jobs. The conversation and message queries will also have SQL inner joins.
