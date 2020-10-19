@@ -1,6 +1,7 @@
 # 1. SPA or Traditional?
 
 # 2. URLs
+HomePage https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#sign-up
 
 # 3. REST API
 
