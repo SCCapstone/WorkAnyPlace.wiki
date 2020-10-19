@@ -9,6 +9,7 @@
 7. Start a conversation - start conversation with a user that has accepted your job or whose job you accepted.
 8. Delete a job - remove a job you no longer want posted.
 9. Send a message - send a message to a worker/job lister you have encountered.
+https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#messages
 ![](https://user-images.githubusercontent.com/69923753/94378039-19373200-00f4-11eb-9ffc-94e49939112d.png)
 10. Manage account - edit profile pic, username, jobs, password, and wallet info.
 11. Give ratings - Rate other users you've encountered to ensure highest value.
