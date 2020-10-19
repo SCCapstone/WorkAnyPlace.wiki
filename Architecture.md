@@ -1,7 +1,7 @@
 # 1. SPA or Traditional?
 
 # 2. URLs
-Sign Up https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#sign-up
+Sign Up [www.workanyplace.com/signup](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#sign-up) 
 
 Login https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#login
 
