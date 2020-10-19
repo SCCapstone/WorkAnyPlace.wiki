@@ -3,7 +3,10 @@
 2. User can log in to existing account- Allow user to securely sign in with username and password to WorkAnyPlace app.
 ![](https://i.imgur.com/U5mWqfV.png)
 3. Search a job- use search bar to find jobs that you'd like to accomplish, search can be done by type of job, by pay, location, or start time
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Cb9034be23c277340d04b0ae630371d6b/projects/M44002ef0d90a699921c550e65f0d90001600718844363/pages/19ab51aac63f478a8682eb2cb2df1bff/image/19ab51aac63f478a8682eb2cb2df1bff.png)
 4. Post a job - allows user to post jobs that other users can accept
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C38df29c36fc24b6a98d26bd5943ef81f/projects/Mf4df5a7b1666c2490afc92aa3d372f2d1600717272833/pages/2856e7f174db47cd836543a26e65df32/image/2856e7f174db47cd836543a26e65df32.png)
+
 5. Request a job - a user can request to accept a job
 6. Approve a job request- the job poster can approve a job request from a user
 7. Start a conversation - start conversation with a user that has accepted your job or whose job you accepted.
