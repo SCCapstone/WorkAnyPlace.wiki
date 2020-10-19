@@ -10,45 +10,45 @@
 
 At the bottom of every page that will allow the user to jump to one of four main pages.
 
-## Messages Overview
+## MessagesOverview
 ![](https://i.imgur.com/m357GZd.png)
 
 A list of all the conversations.
 
-## Messages Header
+## MessagesHeader
 ![](https://i.imgur.com/FR1mpQX.png)
 
 The header at the top of the Messages page, has a button to start new conversations.
 
-## Conversation Content
+## ConversationContent
 ![](https://i.imgur.com/qwx4Lww.png)
 
 The messages between a job poster and a job worker.  Each message has a timestamp and is next to the profile picture of the user who said it.
 
-## Conversation Header
+## ConversationHeader
 ![](https://i.imgur.com/CiiU9XY.png)
 
 The header at the top of a conversation, says the name of who the conversation is with and has a back button that takes the user back to the Messages page.
 
-## Message Box
+## MessageBox
 ![](https://i.imgur.com/ZIWDr7q.png)
 
 The place where users type information/messages.  Used both on the the Conversation page and all of the app when inputting information.
 
-## Search Bar
+## SearchBar
 ![](https://i.imgur.com/02ljrzr.png)
 
 This is not necessarily what our search bar will look like but there will be multiple search bars across the app to search through posted jobs, accepted jobs, or conversations.
 
-## Job Content List
+## JobContentList
 ![](https://i.imgur.com/FWMwss7.png)
 
-## Job Posting Content List
+## JobPostingContentList
 ![](https://i.imgur.com/nCtgfM3.png)
 
 A list of all the posted jobs, the same view would be on the Jobs page and My Jobs page.
 
-## Scroll Bar
+## ScrollBar
 ![](https://i.imgur.com/rmtQCO5.png)
 
 The scroll bar is on the right side of any page that has a list too big to fill in the screen.  
