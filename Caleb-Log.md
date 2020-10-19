@@ -9,3 +9,5 @@
 10/4 - Created personal repo and started working on practice ionic app.
 
 10/11 - Worked on research app. Added it to GitHub and then created a screen recording and uploaded it to youtube. The link is in the README in my personal repo. Link to personal repo: https://github.com/SCCapstone/m3-culch . Also, I added some detail to the requirements page.
+
+10/18 - Added database schemas for User, Posted Jobs, and Accepted Jobs.
