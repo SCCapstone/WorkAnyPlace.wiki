@@ -15,3 +15,6 @@ Discussed requirements with team.
 
 ## October 11, 2020
 Finalized research milestone: https://github.com/SCCapstone/m3-anthonycastellano
+
+## October 19, 2020
+Collaborated with group on Architecture milestone, discussed requirements modifications with team.
