@@ -1,5 +1,7 @@
 # 1. SPA or Traditional?
-
+SPA:
+* Frontend - Angular
+* Backend - Firebase
 # 2. URLs
 Sign Up [www.workanyplace.com/signup](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#sign-up) 
 Home page where user while sign up for a work any place account
