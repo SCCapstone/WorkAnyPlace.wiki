@@ -33,7 +33,7 @@ User can create jobs to be completed by other users on this page.
 MyJobs [www.workanyplace.com/user/jobs/myjobs](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#jobs-and-myjobs)
 Users can see jobs that they have accepted and will work/ have worked already.
 # 3. REST API
-
+REST API is not being implemented in our web app.
 
 # 4. Views
 ## Toolbar
