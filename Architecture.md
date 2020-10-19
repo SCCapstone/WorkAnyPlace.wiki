@@ -2,25 +2,36 @@
 
 # 2. URLs
 Sign Up [www.workanyplace.com/signup](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#sign-up) 
+Home page where user while sign up for a work any place account
 
 Login [www.workanyplace.com/login/user](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#login)
-
-Messages [www.workanyplace.com/user/convo/messages](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#messages)
+login page where user will apply password and username to log into account
 
 Conversation Page [www.workanyplace/convo](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#conversation)
+User will be able to see conversations with other users on this page.
+
+Messages [www.workanyplace.com/user/convo/messages](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#messages)
+Once logged in user will have conversations to select from and message here.
 
 Stat [www.workanyplace.com/user/stat](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#stat)
+User can see stats and efficiency of their profile.
 
 Account Settings [www.workanyplace.com/user/settings](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#account-settings)
+User can monitor settings of their account on this page.
 
 Rate User [www.workanyplace.com/user/rateuser](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#rate-user)
+Here the user will be able to rate people that have completed jobs for them.
 
 View Profile [www.workanyplace.com/user/profile](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#view-profile)
+User will be able to view the profile of their fellow workers here.
 
 Create Jobs [www.workanyplace.com/user/jobs/createjobs](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#create-jobs)
+User can create jobs to be completed by other users on this page.
 
 MyJobs [www.workanyplace.com/user/jobs/myjobs](https://github.com/SCCapstone/WorkAnyPlace/wiki/Design#jobs-and-myjobs)
+Users can see jobs that they have accepted and will work/ have worked already.
 # 3. REST API
+
 
 # 4. Views
 ## Toolbar
