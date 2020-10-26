@@ -19,3 +19,6 @@
 
 10/18/2020
 * worked on the Architecture Milestone with the team
+
+10/25/2020
+* worked on the Source Control Milestone
