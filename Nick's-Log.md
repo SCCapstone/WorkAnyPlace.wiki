@@ -9,3 +9,5 @@
 10/11 Log: Completed the first draft of "Available Jobs" page on ionic server, continuing to work on that. Worked on requirements page summaries.
 
 10/18 Log: Worked on the list of URL's and Queries for the Architecture aspect.
+
+10/25 Log: Submitted pull request and edited source code testing section
