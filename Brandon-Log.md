@@ -18,3 +18,6 @@ Organized and attended our weekly team meeting, worked with team to come up with
 
 ## Week of 10/11
 Organized and attended our weekly team meeting, helped to add the Views for the Architecture milestone
+
+## Week of 10/18
+Organized and attended our weekly team meeting, completed Source Control milestone
