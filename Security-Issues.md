@@ -1,1 +1,1 @@
-Security
+Google Firebase has added security measures to protect sensitive information
