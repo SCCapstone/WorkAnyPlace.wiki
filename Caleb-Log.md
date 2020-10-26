@@ -11,3 +11,5 @@
 10/11 - Worked on research app. Added it to GitHub and then created a screen recording and uploaded it to youtube. The link is in the README in my personal repo. Link to personal repo: https://github.com/SCCapstone/m3-culch . Also, I added some detail to the requirements page.
 
 10/18 - Added database schemas for User, Posted Jobs, and Accepted Jobs.
+
+10/25 - Uploaded code to GitHub and made multiple commits.
