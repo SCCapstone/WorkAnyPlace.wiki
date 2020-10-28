@@ -13,14 +13,14 @@ Organized and attended our weekly team meeting, created Messages and Conversatio
 ## Week of 9/28
 Organized and attended our weekly team meeting, watched Requirements video
 
-## Week of 10/4
+## Week of 10/5
 Organized and attended our weekly team meeting, worked with team to come up with different app features for Requirements milestone, completed Research milestone sample app https://github.com/SCCapstone/m3-brandonrace
 
-## Week of 10/11
+## Week of 10/12
 Organized and attended our weekly team meeting, helped to add the Views for the Architecture milestone
 
-## Week of 10/18
+## Week of 10/19
 Organized and attended our weekly team meeting, completed Source Control milestone
 
-## Week of 10/25
+## Week of 10/26
 Organized and attended our weekly team meeting, discussed Ethical, Legal, and Security issues with team, wrote Ethical Issues wiki
