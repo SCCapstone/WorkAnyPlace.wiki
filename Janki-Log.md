@@ -22,3 +22,6 @@
 
 10/25/2020
 * worked on the Source Control Milestone
+
+11/2/2020
+* worked on the Ethical, Legal, Security Milestone with the team
