@@ -11,3 +11,5 @@
 10/18 Log: Worked on the list of URL's and Queries for the Architecture aspect.
 
 10/25 Log: Submitted pull request and edited source code testing section, also solved a merge conflict.
+
+11/1 Log: Completed Security Issues Page
