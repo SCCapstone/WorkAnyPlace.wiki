@@ -1,3 +1,3 @@
-Unsure if doing payment through app, but would use PayPal
+Our web app is not violating any licensing agreements, and the only third-party software we plan to integrate would be for user-to-user payment. We plan to do this via PayPal or Venmo through PayPal Checkout. This is a cross-platform tool offered by PayPal for free and gives customers the option to pay with their PayPal/Venmo accounts or with a credit/debit card. Other alternatives to this payment process could leave it more up the web app users to coordinate payment via any method they choose (cash, check, etc.) and would not require the use of third-party software.
 
-Terms of services
+Other legal issues that could arise would be the illegal use of personal information obtained from WorkAnyPlace such as names and addresses. We will require all new users to read and accept a terms of service when signing up, establishing an agreement stating that any service/data provided by WorkAnyPlace is to be used in a legally binding way.
