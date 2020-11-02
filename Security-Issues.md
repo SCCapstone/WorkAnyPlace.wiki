@@ -1,1 +1,2 @@
-Google Firebase has added security measures to protect sensitive information
+Some possible security issues could include invasion of privacy between client and worker. For instance, if a client posted a job that had to be done at their house, and an accepted worker then received information to their personal home address, they could've gained access to the address. We will require that once a job is completed, the messages containing address or phone information disappear so that neither the worker or client can come into contact with one another to avoid harassment.
+When it comes to software and server security, we plan to use Google Firebase because it has built in security measures to protect sensitive information from our clients and our servers.
