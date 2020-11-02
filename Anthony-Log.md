@@ -23,4 +23,4 @@ Collaborated with group on Architecture milestone, discussed requirements modifi
 Completed requirements for Source Control milestone, discussed next milestone with team.
 
 ## November 2, 2020
-Wrote wiki page for Security Issues, met with team and discussed milestone plans for the rest of the semester.
+Wrote wiki page for security issues, met with team and discussed milestone plans for the rest of the semester.
