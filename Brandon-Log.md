@@ -24,3 +24,6 @@ Organized and attended our weekly team meeting, completed Source Control milesto
 
 ## Week of 10/26
 Organized and attended our weekly team meeting, discussed Ethical, Legal, and Security issues with team, wrote Ethical Issues wiki
+
+## Week of 11/2
+Organized and attended our weekly team meeting, discussed goals and plan for the final milestone
