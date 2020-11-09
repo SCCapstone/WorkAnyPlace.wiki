@@ -13,3 +13,5 @@
 10/25 Log: Submitted pull request and edited source code testing section, also solved a merge conflict.
 
 11/1 Log: Completed Security Issues Page
+
+11/8 Log: met with team via zoom and discussed plans in the upcoming weeks.
