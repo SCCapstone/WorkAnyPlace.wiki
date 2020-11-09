@@ -24,3 +24,6 @@ Completed requirements for Source Control milestone, discussed next milestone wi
 
 ## November 2, 2020
 Wrote wiki page for security issues, met with team and discussed milestone plans for the rest of the semester.
+
+## November 9, 2020
+Met with team, discussed plans for this week.
