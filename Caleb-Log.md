@@ -10,6 +10,8 @@
 
 10/11 - Worked on research app. Added it to GitHub and then created a screen recording and uploaded it to youtube. The link is in the README in my personal repo. Link to personal repo: https://github.com/SCCapstone/m3-culch . Also, I added some detail to the requirements page.
 
+11/9 - Setup google account that will be used for Firebase. Connected Firebase to app and worked on login and signup page. Pushed new code to branch iss9 and will merge with master when login page and signup page are finished.
+
 10/18 - Added database schemas for User, Posted Jobs, and Accepted Jobs.
 
 10/25 - Uploaded code to GitHub and made multiple commits.
