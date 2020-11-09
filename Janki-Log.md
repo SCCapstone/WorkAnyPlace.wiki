@@ -25,3 +25,6 @@
 
 11/2/2020
 * worked on the Ethical, Legal, Security Milestone with the team
+
+11/8/2020
+* met with the team and discussed plans for this week.
