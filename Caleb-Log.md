@@ -15,3 +15,7 @@
 10/25 - Uploaded code to GitHub and made multiple commits.
 
 11/9 - Setup google account that will be used for Firebase. Connected Firebase to app and worked on login and signup page. Pushed new code to branch iss9 and will merge with master when login page and signup page are finished.
+
+11/20 - Worked on login and signup. Login and signup page done with email and password.
+
+11/27 - Added username and group to signup page. Had to connect the firestore to hold usernames and other related info to user. The last thing that has to be done to login and signup is show if username is taken or not. I pushed all this code to the iss9 repo with message "almost done"
