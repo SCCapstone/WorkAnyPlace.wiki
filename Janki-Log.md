@@ -28,3 +28,6 @@
 
 11/8/2020
 * met with the team and discussed plans for this week.
+
+11/27/2020
+* worked on the proof of concept milestone
