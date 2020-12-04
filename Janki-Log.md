@@ -31,3 +31,6 @@
 
 11/27/2020
 * worked on the proof of concept milestone
+
+11/4/2020
+* worked on the proof of concept milestone
