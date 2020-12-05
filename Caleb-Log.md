@@ -19,3 +19,8 @@
 11/20 - Worked on login and signup. Login and signup page done with email and password.
 
 11/27 - Added username and group to signup page. Had to connect the firestore to hold usernames and other related info to user. The last thing that has to be done to login and signup is show if username is taken or not. I pushed all this code to the iss9 repo with message "almost complete".
+
+12/1 - Started connecting the jobs posted and my jobs to firebase.
+
+12/3 - Finished adding the jobs posted and my jobs to firebase. Now a user can post a job to the database and refresh the page and see the job they posted and jobs that have been posted by other users. Also, you can accept a job and it will be added to your my jobs page and saved to the database. A user also has the ability to delete a job if it is their job posting. This was all pushed to the my-jobs branch and merged into master.
+
