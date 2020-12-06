@@ -35,4 +35,4 @@ Organized and attended our weekly team meeting, talked about first things to imp
 Organized and attended our weekly team meeting, discussed what we wanted each person to do for our Proof of Concept
 
 ## Week of 11/30
-Added Messages and Stats pages, routed Messages and Stats pages, formatted top and bottom tabs, added and routed Logout button, helped other team members fix smaller issues
+Added My Jobs, Messages and Stats pages, routed My Jobs, Messages, and Stats pages, formatted top and bottom tabs, added and routed Logout button, helped other team members fix smaller issues
