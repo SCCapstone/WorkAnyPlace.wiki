@@ -27,3 +27,12 @@ Organized and attended our weekly team meeting, discussed Ethical, Legal, and Se
 
 ## Week of 11/2
 Organized and attended our weekly team meeting, discussed goals and plan for the final milestone
+
+## Week of 11/9
+Organized and attended our weekly team meeting, talked about first things to implement for our Proof of Concept
+
+## Week of 11/16
+Organized and attended our weekly team meeting, discussed what we wanted each person to do for our Proof of Concept
+
+## Week of 11/30
+Added Messages and Stats pages, routed Messages and Stats pages, formatted top and bottom tabs, added and routed Logout button, helped other team members fix smaller issues
