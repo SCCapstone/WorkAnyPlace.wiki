@@ -27,3 +27,6 @@ Wrote wiki page for security issues, met with team and discussed milestone plans
 
 ## November 9, 2020
 Met with team, discussed plans for this week.
+
+## December 4, 2020
+Worked with team to create PoC, specifically: login page fixes, job list management, creation and implementation of color scheme and visuals, and deployment to internet through Firebase.
