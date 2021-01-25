@@ -1,11 +1,13 @@
 # **CSCE 492**
 
 ## Week of 1/18
+Organized and attended our weekly team meeting, discussed timeline of overall semester as well as what testing program we wanted to us for the upcoming milestone
 
 ## Week of 1/25
-
+Organized and attended our weekly team meeting, researched Selenium
 
 # **CSCE 490**
+
 ## Week of 8/31
 I organized our first team meeting, we had our first team meeting, added Project Organization Wiki page
 
