@@ -1,5 +1,10 @@
 # **CSCE 492**
 
+## Week of 1/18
+
+## Week of 1/25
+
+
 # **CSCE 490**
 
 ## Week of 8/31
