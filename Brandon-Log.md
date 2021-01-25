@@ -6,7 +6,6 @@
 
 
 # **CSCE 490**
-
 ## Week of 8/31
 I organized our first team meeting, we had our first team meeting, added Project Organization Wiki page
 
