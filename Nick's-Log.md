@@ -17,3 +17,5 @@
 11/8 Log: met with team via zoom and discussed plans in the upcoming weeks.
 
 12/6 Log: Met with team on multiple zoom calls while collaborating and working on Web app. Centered and organized the Stats, Messages, and Jobs page titles. Coded and entered examples on the Messages page, have to link that to user profiles next semester.
+
+1/28 Log: Met with team to discuss testing milestone. Agreed on Selenium for behavioral testing and began learning that. For Unit testing we agreed as a team to use Jasmine. Began learning to use jasmine to complete unit testing.
