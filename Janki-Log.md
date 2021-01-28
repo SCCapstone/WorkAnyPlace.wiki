@@ -36,4 +36,4 @@
 * worked on the proof of concept milestone
 
 1/28/2020
-* Met with team to discuss testing milestone. Agreed on Selenium for behavioral testing and began learning that. For Unit testing we agreed as a team to use Jasmine. Began learning to use jasmine to complete unit testing.
+* Met with team to discuss testing milestone. Agreed to use Selenium for behavioral testing and Jasmine for Unit testing. Began learning to use Jasmine to complete unit testing.
