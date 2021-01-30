@@ -32,4 +32,4 @@ Met with team, discussed plans for this week.
 Worked with team to create PoC, specifically: login page fixes, job list management, creation and implementation of color scheme and visuals, and deployment to internet through Firebase.
 
 ## January 30, 2021
-Met with team to discuss Testing milestone requirements, created tests folder in src directory and wrote unit test for postJob function.
+Met with team to discuss Testing milestone requirements, created tests folder in src directory and wrote unit test for postJob function using Jasmine.
