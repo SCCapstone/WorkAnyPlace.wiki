@@ -28,5 +28,5 @@
 
 1/25/21 - Team meeting to discuss milestones.
 
-1/26/21 - Worked with Branden on the behavioral test using the Selenium IDE. Also, we worked on figuring out how to run the test from command line.
+1/26/21 - Worked with Brandon on the behavioral test using the Selenium IDE. Also, we worked on figuring out how to run the test from command line.
  
