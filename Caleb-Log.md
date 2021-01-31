@@ -25,3 +25,8 @@
 12/3 - Finished adding the jobs posted and my jobs to firebase. Now a user can post a job to the database and refresh the page and see the job they posted and jobs that have been posted by other users. Also, you can accept a job and it will be added to your my jobs page and saved to the database. A user also has the ability to delete a job if it is their job posting. This was all pushed to the my-jobs branch and merged into master.
 
 12/4 - Recorded PoC demo video
+
+1/25/21 - Team meeting to discuss milestones.
+
+1/26/21 - Worked with Branden on the behavioral test using the Selenium IDE. Also, we worked on figuring out how to run the test from command line.
+ 
