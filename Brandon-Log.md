@@ -4,7 +4,7 @@
 Organized and attended our weekly team meeting, discussed timeline of overall semester as well as what testing program we wanted to us for the upcoming milestone
 
 ## Week of 1/25
-Organized and attended our weekly team meeting, researched Selenium
+Organized and attended our weekly team meeting, researched Selenium, worked with Caleb on the behavior test
 
 # **CSCE 490**
 
