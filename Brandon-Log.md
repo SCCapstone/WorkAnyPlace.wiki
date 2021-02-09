@@ -6,6 +6,9 @@ Organized and attended our weekly team meeting, discussed timeline of overall se
 ## Week of 1/25
 Organized and attended our weekly team meeting, researched Selenium, worked with Caleb on the behavior test
 
+## Week of 2/8
+Organized and attended our weekly team meeting, assigned Beta Issues to people
+
 # **CSCE 490**
 
 ## Week of 8/31
