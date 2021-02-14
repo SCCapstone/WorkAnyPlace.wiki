@@ -29,4 +29,6 @@
 1/25/21 - Team meeting to discuss milestones.
 
 1/26/21 - Worked with Brandon on the behavioral test using the Selenium IDE. Also, we worked on figuring out how to run the test from command line.
+
+2/9/21 - Team meeting to assign beta issues. I was tasked with creating the cancel job function under the my jobs page and that is my goal for this week.
  
