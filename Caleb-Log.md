@@ -32,3 +32,4 @@
 
 2/9/21 - Team meeting to assign beta issues. I was tasked with creating the cancel job function under the my jobs page and that is my goal for this week.
  
+2/15/21 - Pushed code for cancel job button to branch cancel-job. Next, I need to improve the design and add the canceled jobs back to the jobs page.
