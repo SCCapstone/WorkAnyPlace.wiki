@@ -35,5 +35,8 @@
 11/4/2020
 * worked on the proof of concept milestone
 
-1/28/2020
+1/28/2021
 * Met with team to discuss testing milestone. Agreed to use Selenium for behavioral testing and Jasmine for Unit testing. Began learning to use Jasmine to complete unit testing.
+
+2/16/2021
+* We met and assigned Beta issues to everyone. The two issues that started working on are populate the stats page and rate a user. 
