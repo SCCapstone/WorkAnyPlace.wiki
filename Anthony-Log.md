@@ -33,3 +33,6 @@ Worked with team to create PoC, specifically: login page fixes, job list managem
 
 ## January 30, 2021
 Met with team to discuss Testing milestone requirements, created tests folder in src directory and wrote unit test for postJob function using Jasmine.
+
+## February 26, 2021
+Worked on email notification, job searching, and other features for the Beta Release Milestone.
