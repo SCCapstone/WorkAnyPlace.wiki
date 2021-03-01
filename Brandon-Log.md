@@ -13,7 +13,7 @@ Organized and attended our weekly team meeting, assigned Beta Issues to people
 Worked on my assigned issues, added reset password feature
 
 ## Week of 2/28
-Worked on my assigned issues, fixed logout so it didn't autofill in login information upon logout, resized and reformatted job posts, did various other small additions
+Worked on my assigned issues, fixed logout so it didn't autofill in login information upon logout, resized and reformatted job posts, did various other small additions, released Beta Release tag
 
 # **CSCE 490**
 
