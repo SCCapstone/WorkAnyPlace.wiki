@@ -35,3 +35,6 @@
 2/15/21 - Pushed code for cancel job button to branch cancel-job. Next, I need to improve the design and add the canceled jobs back to the jobs page.
 
 2/18/21 - Added are you sure pop up box for cancel job button. Pushed code to cancel-job branch.
+
+2/28/21 - For the beta release I : 1. synced up functions so it refreshes on its own 2. organized variables and functions 
+3. Added cancel job button. 4. Added profile pictures and synced it with firebase. 5. Made jobs-detail page that will show job details when you select a posted job and it will allow for you to accept or delete that job. 6. Set up a button that will allow user to change profile pic in settings 
