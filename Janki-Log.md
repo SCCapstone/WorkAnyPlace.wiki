@@ -40,3 +40,6 @@
 
 2/16/2021
 * We met and assigned Beta issues to everyone. The two issues that started working on are populate the stats page and rate a user. 
+
+2/21/2021
+* Worked on the Stats page and the completed jobs button for the beta release. 
