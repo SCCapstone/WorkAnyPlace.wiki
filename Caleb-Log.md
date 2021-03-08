@@ -38,3 +38,5 @@
 
 2/28/21 - For the beta release I : 1. synced up functions so it refreshes on its own 2. organized variables and functions 
 3. Added cancel job button. 4. Added profile pictures and synced it with firebase. 5. Made jobs-detail page that will show job details when you select a posted job and it will allow for you to accept or delete that job. 6. Set up a button that will allow user to change profile pic in settings 
+
+3/8/21 - Attended meeting where we assigned RC1 issues for the week.
