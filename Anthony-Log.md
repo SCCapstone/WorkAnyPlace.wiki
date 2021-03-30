@@ -36,3 +36,6 @@ Met with team to discuss Testing milestone requirements, created tests folder in
 
 ## February 26, 2021
 Worked on email notification, job searching, and other features for the Beta Release Milestone.
+
+## March 30, 2021
+Been working on/completed job search bar, messaging page, conversation page, various bug fixes. Discussed plan for future releases with team.
