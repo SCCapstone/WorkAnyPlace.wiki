@@ -40,3 +40,5 @@
 3. Added cancel job button. 4. Added profile pictures and synced it with firebase. 5. Made jobs-detail page that will show job details when you select a posted job and it will allow for you to accept or delete that job. 6. Set up a button that will allow user to change profile pic in settings 
 
 3/8/21 - Attended meeting where we assigned RC1 issues for the week.
+
+4/4/21 - for RC1 milestone I have: default profile pic fix, added pic to stats, created update profile pic page, added ability to update account in account settings, added posted jobs to my jobs, bug fixes, worked on bonus feature that allows for user to upload pics to posts.
