@@ -43,3 +43,6 @@
 
 2/21/2021
 * Worked on the Stats page and the completed jobs button for the beta release. 
+
+3/28/2021
+* Been working on the completed jobs page and the crated jobs page for the RC1 milestone. 
