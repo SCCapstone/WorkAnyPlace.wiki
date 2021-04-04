@@ -22,3 +22,5 @@
 2/28 Log: Met numerous times with team to discuss milestone. Worked on message and conversation pages, got the ability to send a message. Need to set up on firestore to gather the database and deploy to the conversations.
 
 3/8 Log: Met with team and picked issues for first week of RC1 to work on.
+
+4/4 Log: Met with team, discussed additional functions of our web app. Changed the coloring of cursors to the original color purple that we discussed on the web and mobile iOS versions, instead of the default iOS blue.
