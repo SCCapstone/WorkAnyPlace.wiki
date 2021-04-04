@@ -15,6 +15,21 @@ Worked on my assigned issues, added reset password feature
 ## Week of 2/28
 Worked on my assigned issues, fixed logout so it didn't autofill in login information upon logout, resized and reformatted job posts, did various other small additions, released Beta Release tag
 
+## Week of 3/7
+Organized and attended our weekly team meeting, created new RC1 Release issues, assigned half of the issues out to be worked on
+
+## Week of 3/14
+Organized and attended our weekly team meeting
+
+## Week of 3/21
+Organized and attended our weekly team meeting, added icons to Stats page, worked on putting multiple columns of jobs on the Find Jobs and My Jobs pages
+
+## Week of 3/28
+Organized and attended our weekly team meeting, completed adding multiple columns of jobs in the Find Jobs and My Jobs pages
+
+## Week of 4/4
+Organized and attended our weekly team meeting
+
 # **CSCE 490**
 
 ## Week of 8/31
