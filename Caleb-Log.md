@@ -41,4 +41,4 @@
 
 3/8/21 - Attended meeting where we assigned RC1 issues for the week.
 
-4/4/21 - for RC1 milestone I have: default profile pic fix, added pic to stats, created update profile pic page, added ability to update account in account settings, added posted jobs to my jobs, bug fixes, completed bonus feature: pictures can now be uploaded with posts.
+4/4/21 - for RC1 milestone I have: default profile pic fix, added pic to stats, created update profile pic page, added ability to update account in account settings, added posted jobs to my jobs, bug fixes, completed bonus feature that allows users to add pictures to their posts when creating a post.
