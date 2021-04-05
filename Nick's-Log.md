@@ -23,4 +23,4 @@
 
 3/8 Log: Met with team and picked issues for first week of RC1 to work on.
 
-4/4 Log: Met with team, discussed additional functions of our web app. Changed the coloring of cursors to the original color purple that we discussed on the web and mobile iOS versions, instead of the default iOS blue.
+4/4 Log: Met with team, discussed additional functions of our web app. Changed the coloring of cursors to the original color purple that we discussed on the web and mobile iOS versions, instead of the default iOS blue. Changed the mobile button action color from the default iOS blue to the secondary purple we agreed on. That way when you click a button for example, "login" or "accept job" then you will see the button change from the gray to active purple as you press.
