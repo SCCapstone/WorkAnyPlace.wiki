@@ -28,7 +28,7 @@ Organized and attended our weekly team meeting, added icons to Stats page, worke
 Organized and attended our weekly team meeting, completed adding multiple columns of jobs in the Find Jobs and My Jobs pages
 
 ## Week of 4/4
-Organized and attended our weekly team meeting
+Organized and attended our weekly team meeting, removed job description from Find Jobs page, added location to job posts, added ability to search by location, reformatted job cards, makes text color more readable on alerts, added ability to change password from account settings, tagged commit for RC1 Release
 
 # **CSCE 490**
 
