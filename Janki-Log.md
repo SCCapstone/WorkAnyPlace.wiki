@@ -46,3 +46,6 @@
 
 3/28/2021
 * Been working on the completed jobs page and the crated jobs page for the RC1 milestone. 
+
+4/4/2021
+* For the RC1 milestone, I worked on the jobs completed page, jobs created page, and the rating of users.
