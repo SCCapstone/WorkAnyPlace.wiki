@@ -30,6 +30,9 @@ Organized and attended our weekly team meeting, completed adding multiple column
 ## Week of 4/4
 Organized and attended our weekly team meeting, removed job description from Find Jobs page, added location to job posts, added ability to search by location, reformatted job cards, makes text color more readable on alerts, added ability to change password from account settings, tagged commit for RC1 Release
 
+## Week of 4/11
+Organized and attended our weekly team meeting, fixed UI color contrast on user rating popup, changed Login and Create Job fillscreen buttons to not be fillscreen buttons, worked with team to come up with issues for the team we were reviewing for the Quality Assurance milestone, added labels and milestones to the issues assigned to us for the Quality Assurance milestone
+
 # **CSCE 490**
 
 ## Week of 8/31
