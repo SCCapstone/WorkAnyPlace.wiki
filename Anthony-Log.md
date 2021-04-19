@@ -40,4 +40,5 @@ Worked on email notification, job searching, and other features for the Beta Rel
 ## March 30, 2021
 Been working on/completed job search bar, messaging page, conversation page, various bug fixes. Discussed plan for future releases with team.
 
-## April 4, 2021
+## April 14, 2021
+Found bugs and created issues for TheChads project, fixed multiple bugs that were reported as issues, and met with team to discuss upcoming release and testing milestones.
