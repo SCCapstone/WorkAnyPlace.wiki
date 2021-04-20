@@ -34,7 +34,7 @@ Organized and attended our weekly team meeting, removed job description from Fin
 Organized and attended our weekly team meeting, fixed UI color contrast on user rating popup, changed Login and Create Job fillscreen buttons to not be fillscreen buttons, worked with team to come up with issues for the team we were reviewing for the Quality Assurance milestone, added labels and milestones to the issues assigned to us for the Quality Assurance milestone, removed useless Hours Worked metric, added parameter to price to set price range of $0.01-$999.99, added parameter to price to only accept valid prices (less than 3 decimal places)
 
 ## Week of 4/18
-Organized and attended our weekly team meeting
+Organized and attended our weekly team meeting, fixed back button routing on Change Profile Pic and Change Password Pages, fixed URLs to say page names instead of tab#, centered titles on pages that had uncentered titles, changed Create Account and Send Password Reset Link buttons to not be fillscreen buttons
 
 # **CSCE 490**
 
