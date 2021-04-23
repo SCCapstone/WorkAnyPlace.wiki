@@ -43,4 +43,4 @@
 
 4/4/21 - for RC1 milestone I have: default profile pic fix, added pic to stats, created update profile pic page, added ability to update account in account settings, added posted jobs to my jobs, bug fixes, completed bonus feature that allows users to add pictures to their posts when creating a post.
 
-4/22/21 - I completed all my issues: Updating settings works now, Can only upload pictures instead of any file when posting pictures to jobs, UI fixed for posting pictures page, pictures added to the my jobs page. I also fixed the UI of my jobs page and created my jobs detail page. In the my jobs detail page a user can complete the selected job or cancel the selected job.
+4/22/21 - I completed all my issues: Updating settings works now, Can only upload pictures instead of any file when posting pictures to jobs, UI fixed for posting pictures page, pictures added to the my jobs page. I also fixed the UI of my jobs page and created my jobs detail page. In the my jobs detail page a user can complete the selected job or cancel the selected job. I helped write text on the welcome screen as well.
