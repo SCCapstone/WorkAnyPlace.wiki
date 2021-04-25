@@ -37,7 +37,7 @@ Organized and attended our weekly team meeting, fixed UI color contrast on user 
 Organized and attended our weekly team meeting, fixed back button routing on Change Profile Pic and Change Password Pages, fixed URLs to say page names instead of tab#, centered titles on pages that had uncentered titles, changed Create Account and Send Password Reset Link buttons to not be fillscreen buttons, created and routed Welcome page which served as the splash page for our webapp, worked with team to populate content on Welcome page
 
 ## Week of 4/25
-Added length parameters for job title, category, and description, set price range to $0.01-$9999.99, centered more uncentered page titles, added length parameters for the signup criteria of username, password, and skill
+Added length parameters for job title, category, and description, set price range to $0.01-$9999.99, centered more uncentered page titles, added length parameters for the signup criteria of username, password, and skill, readded logout button to main tabs, added instructions for updating Account Settings, added ability to change password within the app instead of via reset password email
 
 # **CSCE 490**
 
