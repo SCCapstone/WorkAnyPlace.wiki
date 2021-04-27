@@ -42,3 +42,6 @@ Been working on/completed job search bar, messaging page, conversation page, var
 
 ## April 14, 2021
 Found bugs and created issues for TheChads project, fixed multiple bugs that were reported as issues, and met with team to discuss upcoming release and testing milestones.
+
+## April 25, 2021
+Finished remaining issues for 1.0 release, created unit tests, recorded final demo presentation with group.
