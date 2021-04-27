@@ -26,3 +26,5 @@
 4/4 Log: Met with team, discussed additional functions of our web app. Changed the coloring of cursors to the original color purple that we discussed on the web and mobile iOS versions, instead of the default iOS blue. Changed the mobile button action color from the default iOS blue to the secondary purple we agreed on. That way when you click a button for example, "login" or "accept job" then you will see the button change from the gray to active purple as you press. Created 4 Accounts for WorkAnyPlace to post jobs with pictures and descriptions for users to see.
 
 4/19 Log: Met with team, recorded and posted issues of TheChads project. Worked on location of WorkAnyPlace, setting the limit of characters of username.
+
+4/26 Log: Met with team. Fixed bug on Location of Job Postings to be in City, ST notation of the United States. Created and Recorded the opening presentation. Created Behavioral tests for creating job, loging in, deleting job, and sending message.
