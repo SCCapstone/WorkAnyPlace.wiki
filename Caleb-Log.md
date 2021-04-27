@@ -45,6 +45,6 @@
 
 4/22/21 - I completed all my issues: Updating settings works now, Can only upload pictures instead of any file when posting pictures to jobs, UI fixed for posting pictures page, pictures added to the my jobs page. I also fixed the UI of my jobs page and created my jobs detail page. In the my jobs detail page a user can complete the selected job or cancel the selected job. I helped write text on the welcome screen as well.
 
-4/25/21 - Helped fix ratings. Made it so user gets feedback and confirms when a job is completed. Created my posted jobs detail page. Fixed bugs.
+4/25/21 - Helped fix ratings. Made it so user gets feedback and confirms when a job is completed. Created my posted jobs detail page and added delete button. Fixed bugs.
 
 4/26/21 - Filmed final demo video.
