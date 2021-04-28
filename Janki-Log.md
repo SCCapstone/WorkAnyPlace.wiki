@@ -49,3 +49,9 @@
 
 4/4/2021
 * For the RC1 milestone, I worked on the jobs completed page, jobs created page, and the rating of users.
+
+4/19/2021
+* Met with team, recorded and posted issues of TheChads project. Worked on fixing the settings page for our app.
+
+4/26/201
+* Met with the team to finish the final realize. worked on fixing the settings page, and edit jobs page. Recorded the final demo video with the team. 
